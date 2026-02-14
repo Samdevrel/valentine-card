@@ -1,0 +1,15 @@
+{
+  "name": "valentine-card",
+  "version": "1.0.0",
+  "description": "💝 Valentine's Day Card Generator - Create personalized love cards!",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
